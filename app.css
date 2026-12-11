@@ -1,0 +1,25 @@
+.infisical-form {
+  container-type: inline-size;
+}
+@container (max-width: 24rem) {
+  .infisical-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+.infisical-settings {
+  container-type: inline-size;
+}
+@container (max-width: 40rem) {
+  .infisical-identity-row {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+  }
+  .infisical-identity-row > span:last-child {
+    grid-column: 2;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .infisical-identity-row > span:nth-child(2) > button > span {
+    flex-wrap: wrap;
+  }
+}
