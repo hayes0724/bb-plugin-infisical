@@ -5,6 +5,9 @@ Versions follow Semantic Versioning. Published tags are immutable and match pack
 
 ## [Unreleased]
 
+### Changed
+- Development dependencies: `@get-bb/plugin-sdk` pinned to 0.6.255 (the SDK bb 0.52.0 ships) and the runtime-shimmed UI packages synced with `bb plugin types`. No runtime change; `engines` unchanged.
+
 ## [1.3.1] - 2026-12-11
 ### Changed
 - Published on GitHub at hayes0724/bb-plugin-infisical under the MIT license; install with `bb plugin install 'git:https://github.com/hayes0724/bb-plugin-infisical.git@^1.3.0'`.
